@@ -55,7 +55,20 @@ def runtime_context():
     return {"torch": torch.__version__, "python": platform.python_version(),
             "machine": platform.machine(), "system": platform.system(),
             "threads": torch.get_num_threads(), "interop_threads": torch.get_num_interop_threads(),
-            "grad_enabled": torch.is_grad_enabled(), "process_nonce": _PROCESS_NONCE}
+            "grad_enabled": torch.is_grad_enabled(), "process_nonce": _PROCESS_NONCE,
+            "context_version": 2, "inference_mode": torch.is_inference_mode_enabled(),
+            "autocast": {device: {"enabled": torch.is_autocast_enabled(device),
+                                   "dtype": str(torch.get_autocast_dtype(device))}
+                         for device in ("cpu", "cuda", "mps", "xpu")},
+            "autocast_cache": torch.is_autocast_cache_enabled(),
+            "matmul_precision": torch.get_float32_matmul_precision(),
+            "cuda_tf32": torch.backends.cuda.matmul.allow_tf32,
+            "fp16_reduced_reduction": torch.backends.cuda.matmul.allow_fp16_reduced_precision_reduction,
+            "bf16_reduced_reduction": torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction,
+            "cudnn_tf32": torch.backends.cudnn.allow_tf32,
+            "cudnn_deterministic": torch.backends.cudnn.deterministic,
+            "cudnn_benchmark": torch.backends.cudnn.benchmark,
+            "deterministic_algorithms": torch.are_deterministic_algorithms_enabled()}
 
 
 def workload_contract(operator, inputs):

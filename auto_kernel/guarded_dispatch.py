@@ -1,4 +1,5 @@
 """Process-local, workload-specific selection from independently replayed evidence."""
+from copy import deepcopy
 from .contracts import workload_contract
 from .correctness_matrix import verify_cases
 from .sequential_runner import callable_source_sha
@@ -29,14 +30,21 @@ class GuardedKernel:
             raise ValueError("the original correctness cases were not reproduced in this runtime")
         self.reference, self.candidate = reference, candidate
         self._reference_code, self._candidate_code = reference.__code__, candidate.__code__
-        self.contract = contract
+        self._contract = deepcopy(contract)
         self.last_route = None
+
+    @property
+    def contract(self):
+        return deepcopy(self._contract)
 
     def __call__(self, **inputs):
         if self.reference.__code__ is not self._reference_code:
             raise ValueError("trusted baseline changed after registration")
-        key = workload_contract(self.contract["operator"], inputs)
-        if key == self.contract and self.candidate.__code__ is self._candidate_code:
+        try:
+            key = workload_contract(self._contract["operator"], inputs)
+        except (ValueError, TypeError):
+            key = None
+        if key == self._contract and self.candidate.__code__ is self._candidate_code:
             self.last_route = "candidate"
             return self.candidate(**inputs)
         self.last_route = "baseline"

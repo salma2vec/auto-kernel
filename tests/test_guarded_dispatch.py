@@ -34,3 +34,22 @@ class DispatchTests(unittest.TestCase):
         try:
             candidate.__code__=different.__code__;guarded(**inputs());self.assertEqual(guarded.last_route,"baseline")
         finally:candidate.__code__=old
+
+    def test_evidence_or_property_mutation_does_not_expand_approval(self):
+        evidence=self.evidence()
+        guarded=GuardedKernel(reference,candidate,evidence,[("__timed__",inputs)])
+        evidence["artifact"]["contract"]["operator"]="changed"
+        exposed=guarded.contract;exposed["operator"]="also changed"
+        self.assertEqual(guarded.contract["operator"],"kernel")
+        guarded(**inputs());self.assertEqual(guarded.last_route,"candidate")
+
+    def test_autocast_and_inference_mode_do_not_reuse_approval(self):
+        guarded=GuardedKernel(reference,candidate,self.evidence(),[("__timed__",inputs)])
+        with torch.autocast("cpu",dtype=torch.bfloat16):
+            guarded(**inputs());self.assertEqual(guarded.last_route,"baseline")
+        with torch.no_grad():
+            evidence=self.evidence()
+            guarded=GuardedKernel(reference,candidate,evidence,[("__timed__",inputs)])
+            guarded(**inputs());self.assertEqual(guarded.last_route,"candidate")
+            with torch.inference_mode():
+                guarded(**inputs());self.assertEqual(guarded.last_route,"baseline")

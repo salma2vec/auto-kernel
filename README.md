@@ -1,29 +1,50 @@
 # auto-kernel
 
-auto-kernel tests whether an operator rewrite is correct and faster inside a measured workload. It profiles a workload, extracts a hot operation, searches a bounded family of substitutions and records the decision to keep or reject each candidate.
+Test kernel rewrites against an explicit workload; retain correctness, timing and
+selection evidence. The system profiles operators, searches bounded substitutions
+and keeps the baseline when a candidate lacks evidence.
 
-The default RMSNorm search tests explicit algebraic changes and native PyTorch operations. Candidate, incumbent and reference timings are interleaved. Promotion requires a practical median speedup and an exact sign-test gate across at least 11 paired repetitions, with alpha divided across a maximum of 100 decisions. Reports retain source hashes, raw timings, correctness checks and rejection reasons.
+The sequential workflow adds tensor-layout contracts, forward + gradient checks,
+randomized paired timing, preallocated testing budgets and exact decision replay.
+A process-local guard selects an approved implementation only for its recorded
+layout and runtime context.
 
 ## Run
 
-Requires Python 3.10+ and PyTorch 2.13+. The CPU path works without accelerator hardware.
+Python 3.10+ and PyTorch 2.13+. CPU operation needs no accelerator.
 
 ```bash
 python -m pip install -e .
-python prepare.py
-python optimize.py --device cpu --seed 42 --repeats 11 --iterations 25 \
-  --minimum-speedup 1.05 --output workspace/search-001
+python -m auto_kernel.sequential_experiment --output workspace/sequential-new
+python -m auto_kernel.replay_panel workspace/sequential-new
 python -m unittest -q
 ```
 
-Each search needs a new output directory. The selected source becomes the active implementation after the search completes. Candidate modules execute as trusted local Python.
+Each collection needs a new directory. The original fixed-repetition search is
+available through `optimize.py`:
 
-## Evidence and scope
+```bash
+python optimize.py --device cpu --seed 42 --repeats 11 --iterations 25 \
+  --minimum-speedup 1.05 --output workspace/search-new
+```
 
-The final frozen [timing calibration](docs/search-calibration.md) recorded **0/100 same-code false promotions and 19/20 slowdown detections on each of Apple M1 CPU and MPS**. Earlier failed rules and raw trials remain available.
+## Evidence
 
-The [workload study](docs/workload-validation.md) matched an always-native baseline; additional search value remains unproven. These measurements cover synthetic workloads and bounded native substitutions. CUDA performance requires separate hardware validation.
+Two retained CPU panels each selected 2/8 native rewrites, with 0/8 identical-code
+and 0/2 deliberate-slowdown promotions. Both selected native linear operations.
+Their observed equal-traffic mean improvements were 1.094x and 1.084x over this
+repository's explicit implementations. These are small synthetic CPU workloads;
+dispatch overhead and CUDA performance are outside those measurements.
 
-CI runs unit tests and builds the wheel. [Methodology and related work](docs/methodology.md) describe the profiling assumptions and experimental limits.
+[Sequential evidence](docs/SEQUENTIAL_EVIDENCE.md) contains the mathematics,
+assumptions, retained results and reproduction commands. The independent audit
+recomputes decisions using exact fractions and checks that every declared control
+is present. Correctness checks cover finite examples; local candidates are trusted
+Python code.
+
+Earlier [timing calibration](docs/search-calibration.md) and
+[workload validation](docs/workload-validation.md) remain available, including
+failed rules. CI tests Python 3.11/3.12, replays both panels and exercises the
+installed wheel outside the checkout.
 
 [MIT license](LICENSE).

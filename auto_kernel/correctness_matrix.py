@@ -1,6 +1,7 @@
 """Reproducible forward, gradient and mutation checks over declared input cases."""
 from __future__ import annotations
 import hashlib
+import math
 import torch
 from .contracts import canonical_digest, input_signature, workload_contract
 
@@ -36,6 +37,8 @@ def _loss(output):
 
 def verify_cases(reference, candidate, cases, *, operator="kernel", rtol=1e-5, atol=1e-6,
                  check_gradients=True):
+    if any(type(t) not in (int, float) or not math.isfinite(t) or t < 0 for t in (rtol, atol)):
+        raise ValueError("correctness tolerances must be finite and nonnegative")
     if not cases or len(cases) > 256 or len({name for name, _ in cases}) != len(cases):
         raise ValueError("provide 1..256 uniquely named case factories")
     if not all(type(name) is str and name for name, _ in cases):

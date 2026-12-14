@@ -66,7 +66,10 @@ class SequentialGate:
         threshold = rational(self.spec.minimum_speedup)
         win = baseline_ns * threshold.denominator > candidate_ns * threshold.numerator
         sign = 1 if win else -1
-        self.log_capitals = [x + math.log1p(sign * float(rational(b))) for x, b in zip(self.log_capitals, self.spec.bets)]
+        def log_factor(b):
+            exact = 1 + sign * rational(b)
+            return math.log(exact.numerator) - math.log(exact.denominator)
+        self.log_capitals = [x + log_factor(b) for x, b in zip(self.log_capitals, self.spec.bets)]
         peak = max(self.log_capitals)
         self.log_e = peak + math.log(math.fsum(math.exp(x-peak) for x in self.log_capitals) / len(self.log_capitals))
         self.pairs += 1; self.wins += int(win)
