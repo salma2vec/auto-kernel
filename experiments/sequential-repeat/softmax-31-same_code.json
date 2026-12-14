@@ -1,0 +1,1108 @@
+{
+  "artifact": {
+    "allocation_sha": "3e84521eaac26acd8c989a64c0ed9334486dcb4fa2a367da1361c65c88173e94",
+    "contract": {
+      "inputs": {
+        "items": [
+          [
+            "dim",
+            {
+              "kind": "int",
+              "value": -1
+            }
+          ],
+          [
+            "x",
+            {
+              "alias_group": 0,
+              "conjugate": false,
+              "device": "cpu",
+              "dtype": "torch.float32",
+              "kind": "tensor",
+              "negative_view": false,
+              "offset": 0,
+              "requires_grad": false,
+              "shape": [
+                4,
+                8,
+                31
+              ],
+              "storage_bytes": 3968,
+              "stride": [
+                248,
+                31,
+                1
+              ]
+            }
+          ]
+        ],
+        "kind": "dict"
+      },
+      "operator": "softmax",
+      "runtime": {
+        "grad_enabled": true,
+        "interop_threads": 9,
+        "machine": "x86_64",
+        "process_nonce": "a7a89126d525478288141f6c4524877b",
+        "python": "3.12.16",
+        "system": "Linux",
+        "threads": 1,
+        "torch": "2.15.0+cpu"
+      },
+      "schema_version": 1,
+      "sha256": "811146187e4d38e18f6f92e08362bead1483d2d3ca58776ae5ec48ad3cb1c483"
+    },
+    "correctness_sha": "a25042abb7e3366eb513269069a5e16ddcb1b948b8156fc4439cadc7ca5d6f97",
+    "pairs": [
+      {
+        "baseline_ns": 27582,
+        "candidate_ns": 16421,
+        "index": 0,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16171,
+        "candidate_ns": 18616,
+        "index": 1,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 57118,
+        "candidate_ns": 17282,
+        "index": 2,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 18345,
+        "candidate_ns": 16842,
+        "index": 3,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 68720,
+        "candidate_ns": 17424,
+        "index": 4,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17003,
+        "candidate_ns": 18004,
+        "index": 5,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17393,
+        "candidate_ns": 16943,
+        "index": 6,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16992,
+        "candidate_ns": 17583,
+        "index": 7,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16892,
+        "candidate_ns": 17393,
+        "index": 8,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16852,
+        "candidate_ns": 17453,
+        "index": 9,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17453,
+        "candidate_ns": 16852,
+        "index": 10,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17403,
+        "candidate_ns": 16882,
+        "index": 11,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17454,
+        "candidate_ns": 16912,
+        "index": 12,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16962,
+        "candidate_ns": 17484,
+        "index": 13,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16882,
+        "candidate_ns": 17534,
+        "index": 14,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17172,
+        "candidate_ns": 16812,
+        "index": 15,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16912,
+        "candidate_ns": 17363,
+        "index": 16,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17663,
+        "candidate_ns": 80072,
+        "index": 17,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16892,
+        "candidate_ns": 18705,
+        "index": 18,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16672,
+        "candidate_ns": 17934,
+        "index": 19,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17723,
+        "candidate_ns": 16782,
+        "index": 20,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 78429,
+        "candidate_ns": 17373,
+        "index": 21,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16932,
+        "candidate_ns": 18224,
+        "index": 22,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17634,
+        "candidate_ns": 16863,
+        "index": 23,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17383,
+        "candidate_ns": 16852,
+        "index": 24,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17473,
+        "candidate_ns": 16872,
+        "index": 25,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17383,
+        "candidate_ns": 16952,
+        "index": 26,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17503,
+        "candidate_ns": 17263,
+        "index": 27,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 22422,
+        "candidate_ns": 16932,
+        "index": 28,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16932,
+        "candidate_ns": 17373,
+        "index": 29,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16922,
+        "candidate_ns": 17373,
+        "index": 30,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17043,
+        "candidate_ns": 17553,
+        "index": 31,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17353,
+        "candidate_ns": 16792,
+        "index": 32,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16812,
+        "candidate_ns": 17464,
+        "index": 33,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17433,
+        "candidate_ns": 16742,
+        "index": 34,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17253,
+        "candidate_ns": 16982,
+        "index": 35,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16902,
+        "candidate_ns": 17153,
+        "index": 36,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16792,
+        "candidate_ns": 17403,
+        "index": 37,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16832,
+        "candidate_ns": 17413,
+        "index": 38,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17102,
+        "candidate_ns": 42901,
+        "index": 39,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17763,
+        "candidate_ns": 17103,
+        "index": 40,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17463,
+        "candidate_ns": 16872,
+        "index": 41,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17523,
+        "candidate_ns": 16761,
+        "index": 42,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17433,
+        "candidate_ns": 16962,
+        "index": 43,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16701,
+        "candidate_ns": 17603,
+        "index": 44,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17413,
+        "candidate_ns": 16913,
+        "index": 45,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16702,
+        "candidate_ns": 17453,
+        "index": 46,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17383,
+        "candidate_ns": 16852,
+        "index": 47,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16881,
+        "candidate_ns": 17303,
+        "index": 48,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16902,
+        "candidate_ns": 17242,
+        "index": 49,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17333,
+        "candidate_ns": 17173,
+        "index": 50,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17563,
+        "candidate_ns": 16912,
+        "index": 51,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16962,
+        "candidate_ns": 17473,
+        "index": 52,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17634,
+        "candidate_ns": 16852,
+        "index": 53,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16882,
+        "candidate_ns": 17573,
+        "index": 54,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17443,
+        "candidate_ns": 16982,
+        "index": 55,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17443,
+        "candidate_ns": 17002,
+        "index": 56,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17012,
+        "candidate_ns": 17333,
+        "index": 57,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16982,
+        "candidate_ns": 49794,
+        "index": 58,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17814,
+        "candidate_ns": 16762,
+        "index": 59,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17513,
+        "candidate_ns": 17012,
+        "index": 60,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17423,
+        "candidate_ns": 16862,
+        "index": 61,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16883,
+        "candidate_ns": 17534,
+        "index": 62,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16872,
+        "candidate_ns": 17433,
+        "index": 63,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17564,
+        "candidate_ns": 16822,
+        "index": 64,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17473,
+        "candidate_ns": 16932,
+        "index": 65,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17493,
+        "candidate_ns": 16841,
+        "index": 66,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17332,
+        "candidate_ns": 16822,
+        "index": 67,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16852,
+        "candidate_ns": 17473,
+        "index": 68,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17573,
+        "candidate_ns": 16922,
+        "index": 69,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16963,
+        "candidate_ns": 17443,
+        "index": 70,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17333,
+        "candidate_ns": 17022,
+        "index": 71,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17353,
+        "candidate_ns": 16802,
+        "index": 72,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16802,
+        "candidate_ns": 17323,
+        "index": 73,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17333,
+        "candidate_ns": 16862,
+        "index": 74,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16872,
+        "candidate_ns": 17413,
+        "index": 75,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17393,
+        "candidate_ns": 16922,
+        "index": 76,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 19737,
+        "candidate_ns": 17032,
+        "index": 77,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17824,
+        "candidate_ns": 16902,
+        "index": 78,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17513,
+        "candidate_ns": 17112,
+        "index": 79,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17152,
+        "candidate_ns": 17473,
+        "index": 80,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16912,
+        "candidate_ns": 17433,
+        "index": 81,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17363,
+        "candidate_ns": 27812,
+        "index": 82,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16672,
+        "candidate_ns": 30437,
+        "index": 83,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17303,
+        "candidate_ns": 16401,
+        "index": 84,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 65645,
+        "candidate_ns": 32772,
+        "index": 85,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16571,
+        "candidate_ns": 17853,
+        "index": 86,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16402,
+        "candidate_ns": 17043,
+        "index": 87,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16912,
+        "candidate_ns": 16381,
+        "index": 88,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 62489,
+        "candidate_ns": 16752,
+        "index": 89,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 17563,
+        "candidate_ns": 16652,
+        "index": 90,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 17163,
+        "candidate_ns": 16521,
+        "index": 91,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16471,
+        "candidate_ns": 17103,
+        "index": 92,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 16922,
+        "candidate_ns": 16261,
+        "index": 93,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16872,
+        "candidate_ns": 16341,
+        "index": 94,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 16892,
+        "candidate_ns": 16211,
+        "index": 95,
+        "order": "AB"
+      }
+    ],
+    "protocol": {
+      "gate": {
+        "alpha": "1/81920",
+        "bets": [
+          "1/10",
+          "1/4",
+          "1/2"
+        ],
+        "max_pairs": 96,
+        "min_pairs": 12,
+        "minimum_speedup": "21/20"
+      },
+      "input_sha256": "f6a3606af8984bbd5e01d2af68bc2cac6a0e1d1113d42ea834ad49c8fd1706c8",
+      "order_seed": 11,
+      "repeats": 5,
+      "schema_version": 1,
+      "warmup": 3
+    },
+    "schema_version": 1,
+    "summary": {
+      "decision": "no_evidence",
+      "log_e": -8.403830130574185,
+      "pairs": 96,
+      "promoted_at": null,
+      "wins": 14
+    }
+  },
+  "audit": {
+    "alpha": "1/81920",
+    "decision": "no_evidence",
+    "log_e": -8.403830130574192,
+    "pairs": 96,
+    "promoted_at": null,
+    "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+    "valid": true,
+    "wins": 14
+  },
+  "correctness": {
+    "atol": 1e-05,
+    "cases": [
+      {
+        "case": "tail31",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    31
+                  ],
+                  "storage_bytes": 3968,
+                  "stride": [
+                    248,
+                    31,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "a7a89126d525478288141f6c4524877b",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "811146187e4d38e18f6f92e08362bead1483d2d3ca58776ae5ec48ad3cb1c483"
+        },
+        "gradient_checked": false,
+        "input_sha256": "616d5e2e4e1f4a3e9bc717f19927cdc6002cd87c6ea6069c01c674df4ad6d244",
+        "passed": true
+      },
+      {
+        "case": "strided65",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    65
+                  ],
+                  "storage_bytes": 16640,
+                  "stride": [
+                    1040,
+                    130,
+                    2
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "a7a89126d525478288141f6c4524877b",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "dc3f9fd8164f29a8ea7577e5c2be0889b95e50ada8a7b95c9f14780366865a4c"
+        },
+        "gradient_checked": false,
+        "input_sha256": "18a47563d53777b9bec35703e367d2d98f797af60cab93ebb61233cae88b15bf",
+        "passed": true
+      },
+      {
+        "case": "float64_gradient17",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float64",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": true,
+                  "shape": [
+                    4,
+                    8,
+                    17
+                  ],
+                  "storage_bytes": 4352,
+                  "stride": [
+                    136,
+                    17,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "a7a89126d525478288141f6c4524877b",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "5a6ee98abf51d96712cca42575ff1c4db27f5b3a3ebbe09481be3bd7f8359761"
+        },
+        "gradient_checked": true,
+        "input_sha256": "2d7f3c49c364a83a12fb0f04c160fd89bc33d2020371cc14e3c8d9e67ed324d1",
+        "passed": true
+      },
+      {
+        "case": "zeros33",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    33
+                  ],
+                  "storage_bytes": 4224,
+                  "stride": [
+                    264,
+                    33,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "a7a89126d525478288141f6c4524877b",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "1914d83a78032b4179d47aab7565dfa659d8d7d664c73f29c1a333a1aef09a65"
+        },
+        "gradient_checked": false,
+        "input_sha256": "46ea0044922b2b2abd12b26ff903d09affec938220fe481258f6e1e44abd9171",
+        "passed": true
+      },
+      {
+        "case": "__timed__",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    31
+                  ],
+                  "storage_bytes": 3968,
+                  "stride": [
+                    248,
+                    31,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "a7a89126d525478288141f6c4524877b",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "811146187e4d38e18f6f92e08362bead1483d2d3ca58776ae5ec48ad3cb1c483"
+        },
+        "gradient_checked": false,
+        "input_sha256": "f6a3606af8984bbd5e01d2af68bc2cac6a0e1d1113d42ea834ad49c8fd1706c8",
+        "passed": true
+      }
+    ],
+    "rtol": 0.0001,
+    "schema_version": 1,
+    "scope": "declared examples and input-mutation contract; not a proof for all tensor values",
+    "valid": true
+  },
+  "ledger": {
+    "allocations": [
+      {
+        "alpha": "1/40",
+        "candidate_sha": "74f9a1d7565737cf5edbdc7f709a669b8bb6563abaa6201b44d6f684701973b8",
+        "index": 0,
+        "previous_sha": "0000000000000000000000000000000000000000000000000000000000000000",
+        "protocol_sha": "83438a1536a1fb4606c57741d4c91e17632c857d65631121c26125cc1ae0251d",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "40fe92e29f0da53b02de91ac09e54ef8ef28abb9f924c9bec3cd4b3507829603",
+        "trial_id": "rms_norm-31-native",
+        "workload_sha": "21efb8c3dfc407b9112a8d60b89b6d1d033f5da5313339b589f3da1e6f5756fd"
+      },
+      {
+        "alpha": "1/80",
+        "candidate_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "index": 1,
+        "previous_sha": "40fe92e29f0da53b02de91ac09e54ef8ef28abb9f924c9bec3cd4b3507829603",
+        "protocol_sha": "dad0d42e08cbf32d5776a91755ec5c48b2bfc2e17be553db6e9f0ff9188073ca",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "1e9eecea9344f37cc1a48c39500730a019376c921434c2371ddb4f4f403535f7",
+        "trial_id": "rms_norm-31-same_code",
+        "workload_sha": "21efb8c3dfc407b9112a8d60b89b6d1d033f5da5313339b589f3da1e6f5756fd"
+      },
+      {
+        "alpha": "1/160",
+        "candidate_sha": "cc9ba66f25aacdf035c59440f9cc90a06f42e5d53534f4101593ed8ef0ebef2f",
+        "index": 2,
+        "previous_sha": "1e9eecea9344f37cc1a48c39500730a019376c921434c2371ddb4f4f403535f7",
+        "protocol_sha": "ad53efa322cf4867ad35f50bb15b4b7bf992d43663a4f43aa55fc13499d7b9b4",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "b7ee57603f6c73ab77cc2c1766d87670ab33b5d89273b093546494f160431cdc",
+        "trial_id": "rms_norm-31-slowdown",
+        "workload_sha": "21efb8c3dfc407b9112a8d60b89b6d1d033f5da5313339b589f3da1e6f5756fd"
+      },
+      {
+        "alpha": "1/320",
+        "candidate_sha": "74f9a1d7565737cf5edbdc7f709a669b8bb6563abaa6201b44d6f684701973b8",
+        "index": 3,
+        "previous_sha": "b7ee57603f6c73ab77cc2c1766d87670ab33b5d89273b093546494f160431cdc",
+        "protocol_sha": "07fc634f62ac2fe4434f8d1b437aef04f31f46559f783c624b68590943d3c6eb",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "5f925925b37811d3d3effcbd854f29408768bdd4216284068a87601d8f3303a7",
+        "trial_id": "rms_norm-128-native",
+        "workload_sha": "6f7a8379f60d8c4362bff14dc2cd84661f00115d416184690457c129feedf022"
+      },
+      {
+        "alpha": "1/640",
+        "candidate_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "index": 4,
+        "previous_sha": "5f925925b37811d3d3effcbd854f29408768bdd4216284068a87601d8f3303a7",
+        "protocol_sha": "a4082588ebf2be072da3d0b867cedcdf17c11965083cc6bcc1e59d93ae179194",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "778b3d602eb266a3cfd7bd71ccfb45cd64bd990cc7078fbf452a993da23d2faf",
+        "trial_id": "rms_norm-128-same_code",
+        "workload_sha": "6f7a8379f60d8c4362bff14dc2cd84661f00115d416184690457c129feedf022"
+      },
+      {
+        "alpha": "1/1280",
+        "candidate_sha": "cc9ba66f25aacdf035c59440f9cc90a06f42e5d53534f4101593ed8ef0ebef2f",
+        "index": 5,
+        "previous_sha": "778b3d602eb266a3cfd7bd71ccfb45cd64bd990cc7078fbf452a993da23d2faf",
+        "protocol_sha": "c5aa276b2abd6fa81537db0f9adaf3d64bb8f0cab9ebbb5941fff69b03da2e7f",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "959beb275a8fc2ab7b1a3d2189b66cdf46c8ebdbba78fd30baa65210137b3f0f",
+        "trial_id": "rms_norm-128-slowdown",
+        "workload_sha": "6f7a8379f60d8c4362bff14dc2cd84661f00115d416184690457c129feedf022"
+      },
+      {
+        "alpha": "1/2560",
+        "candidate_sha": "08dc2ed27094dc2c8fe1d73de75ce215d1c13f6bbc0cae495739d6adc609fa54",
+        "index": 6,
+        "previous_sha": "959beb275a8fc2ab7b1a3d2189b66cdf46c8ebdbba78fd30baa65210137b3f0f",
+        "protocol_sha": "16dae07455cef0e60cb17c26bdd61a71cc6fc2540a26cbfe69cf98452d8523f3",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "c45690bc19284818a7a9f1fe49ab7e703d9db53841471de5f107e599ed1b2f49",
+        "trial_id": "layer_norm-31-native",
+        "workload_sha": "1a3738c1b913679ae60bfcf0b33df3cfe8e654a52a80893b39c39eba7a064746"
+      },
+      {
+        "alpha": "1/5120",
+        "candidate_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "index": 7,
+        "previous_sha": "c45690bc19284818a7a9f1fe49ab7e703d9db53841471de5f107e599ed1b2f49",
+        "protocol_sha": "751dea6bbf308f8c705a4b9da722cbaa1daaedc683793616f22cd570e07f4aa4",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "82df6a91d8f634086479bed9af148a896c607e0f9732326ff1ffee388c3b8db9",
+        "trial_id": "layer_norm-31-same_code",
+        "workload_sha": "1a3738c1b913679ae60bfcf0b33df3cfe8e654a52a80893b39c39eba7a064746"
+      },
+      {
+        "alpha": "1/10240",
+        "candidate_sha": "08dc2ed27094dc2c8fe1d73de75ce215d1c13f6bbc0cae495739d6adc609fa54",
+        "index": 8,
+        "previous_sha": "82df6a91d8f634086479bed9af148a896c607e0f9732326ff1ffee388c3b8db9",
+        "protocol_sha": "c75340eab0e2c6dc2c5d793db9be32bace25f8f493ebfd56b8cdadc4ef6dbd36",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "59eeae646e3b75d6dd39099f8354abea02a06bb422143dd54476aebcbddcb047",
+        "trial_id": "layer_norm-128-native",
+        "workload_sha": "d5c966b41171d68a2b79d36ccb8f617ba205630f6f4ba2d536be6bb1a1687b06"
+      },
+      {
+        "alpha": "1/20480",
+        "candidate_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "index": 9,
+        "previous_sha": "59eeae646e3b75d6dd39099f8354abea02a06bb422143dd54476aebcbddcb047",
+        "protocol_sha": "e0827bcf8ba226d8544b619d95efd22d2499ca89f3958955173a3520e4e1b81e",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "8e0f7aabea5c457e6c3a200599e00b646ad3187a6b28b38f86112e8c2bdb0e4e",
+        "trial_id": "layer_norm-128-same_code",
+        "workload_sha": "d5c966b41171d68a2b79d36ccb8f617ba205630f6f4ba2d536be6bb1a1687b06"
+      },
+      {
+        "alpha": "1/40960",
+        "candidate_sha": "af760eb18c634c0b52de90ecca19213f123859c6c5b81a9d7c810066a1943173",
+        "index": 10,
+        "previous_sha": "8e0f7aabea5c457e6c3a200599e00b646ad3187a6b28b38f86112e8c2bdb0e4e",
+        "protocol_sha": "0e07271731e84adfe208ec8c182d4742c91d81debd2f13350654b21478245318",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "4abc257733d93df4ae914e29865f1de25049d7775ecd1e83c3d5d89c59fae27d",
+        "trial_id": "softmax-31-native",
+        "workload_sha": "811146187e4d38e18f6f92e08362bead1483d2d3ca58776ae5ec48ad3cb1c483"
+      },
+      {
+        "alpha": "1/81920",
+        "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "index": 11,
+        "previous_sha": "4abc257733d93df4ae914e29865f1de25049d7775ecd1e83c3d5d89c59fae27d",
+        "protocol_sha": "e50e884babcc8c5829e017103a3a23fd419e2adf3f08d53168aafd402060eb3a",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "3e84521eaac26acd8c989a64c0ed9334486dcb4fa2a367da1361c65c88173e94",
+        "trial_id": "softmax-31-same_code",
+        "workload_sha": "811146187e4d38e18f6f92e08362bead1483d2d3ca58776ae5ec48ad3cb1c483"
+      }
+    ],
+    "schema_version": 1,
+    "total_alpha": "1/20"
+  },
+  "sources": {
+    "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+    "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b"
+  },
+  "status": "no_evidence"
+}

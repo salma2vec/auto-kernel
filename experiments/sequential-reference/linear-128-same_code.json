@@ -1,0 +1,1384 @@
+{
+  "artifact": {
+    "allocation_sha": "61a2ea5b1e37d522020d72f4996696f2193ccd4d18f9662f0d132eda1f377a47",
+    "contract": {
+      "inputs": {
+        "items": [
+          [
+            "bias",
+            {
+              "alias_group": 0,
+              "conjugate": false,
+              "device": "cpu",
+              "dtype": "torch.float32",
+              "kind": "tensor",
+              "negative_view": false,
+              "offset": 0,
+              "requires_grad": false,
+              "shape": [
+                65
+              ],
+              "storage_bytes": 260,
+              "stride": [
+                1
+              ]
+            }
+          ],
+          [
+            "weight",
+            {
+              "alias_group": 1,
+              "conjugate": false,
+              "device": "cpu",
+              "dtype": "torch.float32",
+              "kind": "tensor",
+              "negative_view": false,
+              "offset": 0,
+              "requires_grad": false,
+              "shape": [
+                65,
+                128
+              ],
+              "storage_bytes": 33280,
+              "stride": [
+                128,
+                1
+              ]
+            }
+          ],
+          [
+            "x",
+            {
+              "alias_group": 2,
+              "conjugate": false,
+              "device": "cpu",
+              "dtype": "torch.float32",
+              "kind": "tensor",
+              "negative_view": false,
+              "offset": 0,
+              "requires_grad": false,
+              "shape": [
+                4,
+                8,
+                128
+              ],
+              "storage_bytes": 16384,
+              "stride": [
+                1024,
+                128,
+                1
+              ]
+            }
+          ]
+        ],
+        "kind": "dict"
+      },
+      "operator": "linear",
+      "runtime": {
+        "grad_enabled": true,
+        "interop_threads": 9,
+        "machine": "x86_64",
+        "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+        "python": "3.12.16",
+        "system": "Linux",
+        "threads": 1,
+        "torch": "2.15.0+cpu"
+      },
+      "schema_version": 1,
+      "sha256": "b0d9d45d81c3eb520cd12fd55320f6fe6cd5246eab445b1525d3647ce8666b24"
+    },
+    "correctness_sha": "8dd4cb9cdbd5f9bd21d44b0a585c7f4d0fe0245816db677c2b983e44779e2dae",
+    "pairs": [
+      {
+        "baseline_ns": 134902,
+        "candidate_ns": 263012,
+        "index": 0,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 128390,
+        "candidate_ns": 135343,
+        "index": 1,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 134952,
+        "candidate_ns": 133740,
+        "index": 2,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 189103,
+        "candidate_ns": 120936,
+        "index": 3,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 115776,
+        "candidate_ns": 126556,
+        "index": 4,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 118261,
+        "candidate_ns": 124724,
+        "index": 5,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 164878,
+        "candidate_ns": 124443,
+        "index": 6,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 129902,
+        "candidate_ns": 125465,
+        "index": 7,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 131095,
+        "candidate_ns": 128250,
+        "index": 8,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 130524,
+        "candidate_ns": 216565,
+        "index": 9,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 119303,
+        "candidate_ns": 147115,
+        "index": 10,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 132999,
+        "candidate_ns": 121327,
+        "index": 11,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 123170,
+        "candidate_ns": 137127,
+        "index": 12,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 152345,
+        "candidate_ns": 121667,
+        "index": 13,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 127208,
+        "candidate_ns": 142105,
+        "index": 14,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 120955,
+        "candidate_ns": 128209,
+        "index": 15,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 184225,
+        "candidate_ns": 119152,
+        "index": 16,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 116347,
+        "candidate_ns": 128029,
+        "index": 17,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 131005,
+        "candidate_ns": 116478,
+        "index": 18,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 132628,
+        "candidate_ns": 183343,
+        "index": 19,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 124072,
+        "candidate_ns": 137658,
+        "index": 20,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 132888,
+        "candidate_ns": 120224,
+        "index": 21,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 125294,
+        "candidate_ns": 237684,
+        "index": 22,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 123601,
+        "candidate_ns": 140603,
+        "index": 23,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 128780,
+        "candidate_ns": 145642,
+        "index": 24,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 183423,
+        "candidate_ns": 131796,
+        "index": 25,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 126447,
+        "candidate_ns": 130273,
+        "index": 26,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 128741,
+        "candidate_ns": 130694,
+        "index": 27,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 125906,
+        "candidate_ns": 177292,
+        "index": 28,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 124613,
+        "candidate_ns": 117179,
+        "index": 29,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 124623,
+        "candidate_ns": 116849,
+        "index": 30,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 163505,
+        "candidate_ns": 123281,
+        "index": 31,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 124653,
+        "candidate_ns": 116498,
+        "index": 32,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 121166,
+        "candidate_ns": 131116,
+        "index": 33,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 127488,
+        "candidate_ns": 127729,
+        "index": 34,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 128510,
+        "candidate_ns": 206115,
+        "index": 35,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 123892,
+        "candidate_ns": 131846,
+        "index": 36,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 119834,
+        "candidate_ns": 136214,
+        "index": 37,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 190085,
+        "candidate_ns": 122048,
+        "index": 38,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 138098,
+        "candidate_ns": 122248,
+        "index": 39,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 133609,
+        "candidate_ns": 126707,
+        "index": 40,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 130684,
+        "candidate_ns": 200604,
+        "index": 41,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 129502,
+        "candidate_ns": 126065,
+        "index": 42,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 119894,
+        "candidate_ns": 129922,
+        "index": 43,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 188262,
+        "candidate_ns": 130223,
+        "index": 44,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 121456,
+        "candidate_ns": 144029,
+        "index": 45,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 116788,
+        "candidate_ns": 125625,
+        "index": 46,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 137096,
+        "candidate_ns": 220923,
+        "index": 47,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 116187,
+        "candidate_ns": 125725,
+        "index": 48,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 115886,
+        "candidate_ns": 124091,
+        "index": 49,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 182471,
+        "candidate_ns": 124844,
+        "index": 50,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 139591,
+        "candidate_ns": 131515,
+        "index": 51,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 126627,
+        "candidate_ns": 117399,
+        "index": 52,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 158356,
+        "candidate_ns": 124874,
+        "index": 53,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 131376,
+        "candidate_ns": 117660,
+        "index": 54,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 118241,
+        "candidate_ns": 122969,
+        "index": 55,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 127058,
+        "candidate_ns": 131155,
+        "index": 56,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 121317,
+        "candidate_ns": 212166,
+        "index": 57,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 128079,
+        "candidate_ns": 130343,
+        "index": 58,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 118251,
+        "candidate_ns": 125645,
+        "index": 59,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 119162,
+        "candidate_ns": 213078,
+        "index": 60,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 126586,
+        "candidate_ns": 116868,
+        "index": 61,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 126967,
+        "candidate_ns": 124693,
+        "index": 62,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 138869,
+        "candidate_ns": 191207,
+        "index": 63,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 118602,
+        "candidate_ns": 205674,
+        "index": 64,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 126877,
+        "candidate_ns": 118681,
+        "index": 65,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 188953,
+        "candidate_ns": 120465,
+        "index": 66,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 117179,
+        "candidate_ns": 126647,
+        "index": 67,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 127138,
+        "candidate_ns": 133329,
+        "index": 68,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 134983,
+        "candidate_ns": 189364,
+        "index": 69,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 133700,
+        "candidate_ns": 123170,
+        "index": 70,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 120976,
+        "candidate_ns": 133990,
+        "index": 71,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 204231,
+        "candidate_ns": 144099,
+        "index": 72,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 136706,
+        "candidate_ns": 121768,
+        "index": 73,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 145763,
+        "candidate_ns": 128620,
+        "index": 74,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 182351,
+        "candidate_ns": 127719,
+        "index": 75,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 116798,
+        "candidate_ns": 125124,
+        "index": 76,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 126857,
+        "candidate_ns": 116809,
+        "index": 77,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 124963,
+        "candidate_ns": 122870,
+        "index": 78,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 121497,
+        "candidate_ns": 142215,
+        "index": 79,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 131787,
+        "candidate_ns": 118892,
+        "index": 80,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 121106,
+        "candidate_ns": 135634,
+        "index": 81,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 123631,
+        "candidate_ns": 201867,
+        "index": 82,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 131576,
+        "candidate_ns": 135563,
+        "index": 83,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 149228,
+        "candidate_ns": 137567,
+        "index": 84,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 219992,
+        "candidate_ns": 121556,
+        "index": 85,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 126787,
+        "candidate_ns": 117550,
+        "index": 86,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 128851,
+        "candidate_ns": 119875,
+        "index": 87,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 184855,
+        "candidate_ns": 117720,
+        "index": 88,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 133640,
+        "candidate_ns": 123010,
+        "index": 89,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 121738,
+        "candidate_ns": 137026,
+        "index": 90,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 132648,
+        "candidate_ns": 179265,
+        "index": 91,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 237814,
+        "candidate_ns": 129382,
+        "index": 92,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 128750,
+        "candidate_ns": 128781,
+        "index": 93,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 128330,
+        "candidate_ns": 179576,
+        "index": 94,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 131506,
+        "candidate_ns": 136054,
+        "index": 95,
+        "order": "AB"
+      }
+    ],
+    "protocol": {
+      "gate": {
+        "alpha": "1/5242880",
+        "bets": [
+          "1/10",
+          "1/4",
+          "1/2"
+        ],
+        "max_pairs": 96,
+        "min_pairs": 12,
+        "minimum_speedup": "21/20"
+      },
+      "input_sha256": "e88af8f5d305a4640acc70ce9a9b6a2db27187e08e48dc5727134e3904f918f4",
+      "order_seed": 17,
+      "repeats": 5,
+      "schema_version": 1,
+      "warmup": 3
+    },
+    "schema_version": 1,
+    "summary": {
+      "decision": "no_evidence",
+      "log_e": -3.584451139586908,
+      "pairs": 96,
+      "promoted_at": null,
+      "wins": 38
+    }
+  },
+  "audit": {
+    "alpha": "1/5242880",
+    "decision": "no_evidence",
+    "log_e": -3.5844511395869176,
+    "pairs": 96,
+    "promoted_at": null,
+    "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+    "valid": true,
+    "wins": 38
+  },
+  "correctness": {
+    "atol": 1e-05,
+    "cases": [
+      {
+        "case": "tail31",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "bias",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    16
+                  ],
+                  "storage_bytes": 64,
+                  "stride": [
+                    1
+                  ]
+                }
+              ],
+              [
+                "weight",
+                {
+                  "alias_group": 1,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    16,
+                    31
+                  ],
+                  "storage_bytes": 1984,
+                  "stride": [
+                    31,
+                    1
+                  ]
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 2,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    31
+                  ],
+                  "storage_bytes": 3968,
+                  "stride": [
+                    248,
+                    31,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "linear",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "69d4f07a1a10427b270b3077aa4663618d349f86c5e25eaed3f253bee778d699"
+        },
+        "gradient_checked": false,
+        "input_sha256": "3dc627d87bfbd8110ce237f90df7c8bb2c05cdb232b51fda3aa00e4fe4f6d9f4",
+        "passed": true
+      },
+      {
+        "case": "strided65",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "bias",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    33
+                  ],
+                  "storage_bytes": 132,
+                  "stride": [
+                    1
+                  ]
+                }
+              ],
+              [
+                "weight",
+                {
+                  "alias_group": 1,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    33,
+                    65
+                  ],
+                  "storage_bytes": 8580,
+                  "stride": [
+                    65,
+                    1
+                  ]
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 2,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    65
+                  ],
+                  "storage_bytes": 16640,
+                  "stride": [
+                    1040,
+                    130,
+                    2
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "linear",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "4c11149b2c954097ebe1d9423c45f123919a1f7fa25bc5aa01dd4b88d0e67682"
+        },
+        "gradient_checked": false,
+        "input_sha256": "8e515e66be6828b6f946db0e43aff471592edd6b59ab71f22215fa547fef355f",
+        "passed": true
+      },
+      {
+        "case": "float64_gradient17",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "bias",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float64",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": true,
+                  "shape": [
+                    9
+                  ],
+                  "storage_bytes": 72,
+                  "stride": [
+                    1
+                  ]
+                }
+              ],
+              [
+                "weight",
+                {
+                  "alias_group": 1,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float64",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": true,
+                  "shape": [
+                    9,
+                    17
+                  ],
+                  "storage_bytes": 1224,
+                  "stride": [
+                    17,
+                    1
+                  ]
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 2,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float64",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": true,
+                  "shape": [
+                    4,
+                    8,
+                    17
+                  ],
+                  "storage_bytes": 4352,
+                  "stride": [
+                    136,
+                    17,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "linear",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "795e9e363ce2725b0a90c84db2f9cb48a33dbd0b9c836566b9d54a177bfd7120"
+        },
+        "gradient_checked": true,
+        "input_sha256": "62a43364f1c35a6f332277991bcd9c472316f569b37937965609dbe2a347fe45",
+        "passed": true
+      },
+      {
+        "case": "zeros33",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "bias",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    17
+                  ],
+                  "storage_bytes": 68,
+                  "stride": [
+                    1
+                  ]
+                }
+              ],
+              [
+                "weight",
+                {
+                  "alias_group": 1,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    17,
+                    33
+                  ],
+                  "storage_bytes": 2244,
+                  "stride": [
+                    33,
+                    1
+                  ]
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 2,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    33
+                  ],
+                  "storage_bytes": 4224,
+                  "stride": [
+                    264,
+                    33,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "linear",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "8c1d7836ebf5a4e7233bae4adbb50089223f5aab45bb1b47268d3371f20d9d19"
+        },
+        "gradient_checked": false,
+        "input_sha256": "8cd629a5c74171fc351d0fea6f43edde277fdfb7e55f5364131a03800f558b75",
+        "passed": true
+      },
+      {
+        "case": "__timed__",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "bias",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    65
+                  ],
+                  "storage_bytes": 260,
+                  "stride": [
+                    1
+                  ]
+                }
+              ],
+              [
+                "weight",
+                {
+                  "alias_group": 1,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    65,
+                    128
+                  ],
+                  "storage_bytes": 33280,
+                  "stride": [
+                    128,
+                    1
+                  ]
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 2,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    128
+                  ],
+                  "storage_bytes": 16384,
+                  "stride": [
+                    1024,
+                    128,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "linear",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "b0d9d45d81c3eb520cd12fd55320f6fe6cd5246eab445b1525d3647ce8666b24"
+        },
+        "gradient_checked": false,
+        "input_sha256": "e88af8f5d305a4640acc70ce9a9b6a2db27187e08e48dc5727134e3904f918f4",
+        "passed": true
+      }
+    ],
+    "rtol": 0.0001,
+    "schema_version": 1,
+    "scope": "declared examples and input-mutation contract; not a proof for all tensor values",
+    "valid": true
+  },
+  "ledger": {
+    "allocations": [
+      {
+        "alpha": "1/40",
+        "candidate_sha": "74f9a1d7565737cf5edbdc7f709a669b8bb6563abaa6201b44d6f684701973b8",
+        "index": 0,
+        "previous_sha": "0000000000000000000000000000000000000000000000000000000000000000",
+        "protocol_sha": "83438a1536a1fb4606c57741d4c91e17632c857d65631121c26125cc1ae0251d",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "a23dce789cbf157004eca2fd95911e563a5b5bdff1b4ae95e74fc2c93cf98f8f",
+        "trial_id": "rms_norm-31-native",
+        "workload_sha": "ed8db452734e6d36f0aded925117b3e029e11d86d3e198e582e5505e72a1331f"
+      },
+      {
+        "alpha": "1/80",
+        "candidate_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "index": 1,
+        "previous_sha": "a23dce789cbf157004eca2fd95911e563a5b5bdff1b4ae95e74fc2c93cf98f8f",
+        "protocol_sha": "dad0d42e08cbf32d5776a91755ec5c48b2bfc2e17be553db6e9f0ff9188073ca",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "fc9a20037df056c72a68e3a5a65df0f745b4a0787b30e8a9cace04116365c640",
+        "trial_id": "rms_norm-31-same_code",
+        "workload_sha": "ed8db452734e6d36f0aded925117b3e029e11d86d3e198e582e5505e72a1331f"
+      },
+      {
+        "alpha": "1/160",
+        "candidate_sha": "cc9ba66f25aacdf035c59440f9cc90a06f42e5d53534f4101593ed8ef0ebef2f",
+        "index": 2,
+        "previous_sha": "fc9a20037df056c72a68e3a5a65df0f745b4a0787b30e8a9cace04116365c640",
+        "protocol_sha": "ad53efa322cf4867ad35f50bb15b4b7bf992d43663a4f43aa55fc13499d7b9b4",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "efc25c8c482f7be79280a65a498fa4be8a74e20266d6d2f8291184e3cee0278e",
+        "trial_id": "rms_norm-31-slowdown",
+        "workload_sha": "ed8db452734e6d36f0aded925117b3e029e11d86d3e198e582e5505e72a1331f"
+      },
+      {
+        "alpha": "1/320",
+        "candidate_sha": "74f9a1d7565737cf5edbdc7f709a669b8bb6563abaa6201b44d6f684701973b8",
+        "index": 3,
+        "previous_sha": "efc25c8c482f7be79280a65a498fa4be8a74e20266d6d2f8291184e3cee0278e",
+        "protocol_sha": "07fc634f62ac2fe4434f8d1b437aef04f31f46559f783c624b68590943d3c6eb",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "7cd86b0996533c6da48712c67c538715e0a37baac76d41dbffbbccdb5bfbd180",
+        "trial_id": "rms_norm-128-native",
+        "workload_sha": "14369a96b7f4bb9ed5ce3b722419b8fb94f4bb6ee7a46719185296946622342c"
+      },
+      {
+        "alpha": "1/640",
+        "candidate_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "index": 4,
+        "previous_sha": "7cd86b0996533c6da48712c67c538715e0a37baac76d41dbffbbccdb5bfbd180",
+        "protocol_sha": "a4082588ebf2be072da3d0b867cedcdf17c11965083cc6bcc1e59d93ae179194",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "35c4cdbbcaeca1ac1427a77983621df11cd3eae6b8b41c3dd78df0902d35a5ce",
+        "trial_id": "rms_norm-128-same_code",
+        "workload_sha": "14369a96b7f4bb9ed5ce3b722419b8fb94f4bb6ee7a46719185296946622342c"
+      },
+      {
+        "alpha": "1/1280",
+        "candidate_sha": "cc9ba66f25aacdf035c59440f9cc90a06f42e5d53534f4101593ed8ef0ebef2f",
+        "index": 5,
+        "previous_sha": "35c4cdbbcaeca1ac1427a77983621df11cd3eae6b8b41c3dd78df0902d35a5ce",
+        "protocol_sha": "c5aa276b2abd6fa81537db0f9adaf3d64bb8f0cab9ebbb5941fff69b03da2e7f",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "7d021fdde31c764805505abe30841ddf16d73f7c8bb8088245f4a4270376844e",
+        "trial_id": "rms_norm-128-slowdown",
+        "workload_sha": "14369a96b7f4bb9ed5ce3b722419b8fb94f4bb6ee7a46719185296946622342c"
+      },
+      {
+        "alpha": "1/2560",
+        "candidate_sha": "08dc2ed27094dc2c8fe1d73de75ce215d1c13f6bbc0cae495739d6adc609fa54",
+        "index": 6,
+        "previous_sha": "7d021fdde31c764805505abe30841ddf16d73f7c8bb8088245f4a4270376844e",
+        "protocol_sha": "16dae07455cef0e60cb17c26bdd61a71cc6fc2540a26cbfe69cf98452d8523f3",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "e96706ca5db215ea171a1c5071652ac1e89796cbb1f4c3fd94d2bc3aabf4a572",
+        "trial_id": "layer_norm-31-native",
+        "workload_sha": "491008f140a2974b20d5e240ae5cb216879bd80d4f0900a8c668843838441764"
+      },
+      {
+        "alpha": "1/5120",
+        "candidate_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "index": 7,
+        "previous_sha": "e96706ca5db215ea171a1c5071652ac1e89796cbb1f4c3fd94d2bc3aabf4a572",
+        "protocol_sha": "751dea6bbf308f8c705a4b9da722cbaa1daaedc683793616f22cd570e07f4aa4",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "fd312f2d462a99e94ba37cb1f4fd03a69e4a9de2ad4941482fad524ca4944c64",
+        "trial_id": "layer_norm-31-same_code",
+        "workload_sha": "491008f140a2974b20d5e240ae5cb216879bd80d4f0900a8c668843838441764"
+      },
+      {
+        "alpha": "1/10240",
+        "candidate_sha": "08dc2ed27094dc2c8fe1d73de75ce215d1c13f6bbc0cae495739d6adc609fa54",
+        "index": 8,
+        "previous_sha": "fd312f2d462a99e94ba37cb1f4fd03a69e4a9de2ad4941482fad524ca4944c64",
+        "protocol_sha": "c75340eab0e2c6dc2c5d793db9be32bace25f8f493ebfd56b8cdadc4ef6dbd36",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "8a16829cd70febc5c5a8916b4b5575baf41e160a8cce30d0a877de7bd35e27ff",
+        "trial_id": "layer_norm-128-native",
+        "workload_sha": "cda1cf5b9f7f540208786406576c3736f2536b46f90f418db15eb3289748e07c"
+      },
+      {
+        "alpha": "1/20480",
+        "candidate_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "index": 9,
+        "previous_sha": "8a16829cd70febc5c5a8916b4b5575baf41e160a8cce30d0a877de7bd35e27ff",
+        "protocol_sha": "e0827bcf8ba226d8544b619d95efd22d2499ca89f3958955173a3520e4e1b81e",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "d3d8230bf589f29b98d2e57af6761d9f2f04e295a17f2293089d511cc44172b4",
+        "trial_id": "layer_norm-128-same_code",
+        "workload_sha": "cda1cf5b9f7f540208786406576c3736f2536b46f90f418db15eb3289748e07c"
+      },
+      {
+        "alpha": "1/40960",
+        "candidate_sha": "af760eb18c634c0b52de90ecca19213f123859c6c5b81a9d7c810066a1943173",
+        "index": 10,
+        "previous_sha": "d3d8230bf589f29b98d2e57af6761d9f2f04e295a17f2293089d511cc44172b4",
+        "protocol_sha": "0e07271731e84adfe208ec8c182d4742c91d81debd2f13350654b21478245318",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "42099b04cadcc6dadf046f5ce9c7d036a215099e8ef8d48075e2525c98a9ffb5",
+        "trial_id": "softmax-31-native",
+        "workload_sha": "08cc11270516733f99aa3806f3da2ac93b49d20f8bbb89351c610277fd8b0b51"
+      },
+      {
+        "alpha": "1/81920",
+        "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "index": 11,
+        "previous_sha": "42099b04cadcc6dadf046f5ce9c7d036a215099e8ef8d48075e2525c98a9ffb5",
+        "protocol_sha": "e50e884babcc8c5829e017103a3a23fd419e2adf3f08d53168aafd402060eb3a",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "b284358d6053a5327d5159b13100ff50fdffb7c194c98e103ed84d3d5422da03",
+        "trial_id": "softmax-31-same_code",
+        "workload_sha": "08cc11270516733f99aa3806f3da2ac93b49d20f8bbb89351c610277fd8b0b51"
+      },
+      {
+        "alpha": "1/163840",
+        "candidate_sha": "af760eb18c634c0b52de90ecca19213f123859c6c5b81a9d7c810066a1943173",
+        "index": 12,
+        "previous_sha": "b284358d6053a5327d5159b13100ff50fdffb7c194c98e103ed84d3d5422da03",
+        "protocol_sha": "427bb62592e2782dd33059168288f2ccfc48273091f935dc3eb2b6e71b7cd2dc",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "84c6bbad3de5b5062a926115677e42232db48e61a47f73d083cd4df5ca74d294",
+        "trial_id": "softmax-128-native",
+        "workload_sha": "3a78a9b914b8b22426894f295f01dce61a25fa1592a2ce174a792b85739a38cc"
+      },
+      {
+        "alpha": "1/327680",
+        "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "index": 13,
+        "previous_sha": "84c6bbad3de5b5062a926115677e42232db48e61a47f73d083cd4df5ca74d294",
+        "protocol_sha": "f3141bd6681aff756affa528569c9a1deb7f5957dedf87b4c72771cdb4d58baa",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "8f334626ac81091064738bf7d93e41681fffdce7e63b2eb2dbe0b70968c77183",
+        "trial_id": "softmax-128-same_code",
+        "workload_sha": "3a78a9b914b8b22426894f295f01dce61a25fa1592a2ce174a792b85739a38cc"
+      },
+      {
+        "alpha": "1/655360",
+        "candidate_sha": "964f00d20cd61c1e478c51517389da1deb6b1ff7b7ce78feac48932165015fcd",
+        "index": 14,
+        "previous_sha": "8f334626ac81091064738bf7d93e41681fffdce7e63b2eb2dbe0b70968c77183",
+        "protocol_sha": "c46f4caadff2cd22a112a65e4ccd104ccc4be6725916602dcdb22838fd42d706",
+        "reference_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+        "sha256": "7ce75beb10ceb66d9ea4a23eec18239585b7f8852158f4c5db9914d640e43fca",
+        "trial_id": "linear-31-native",
+        "workload_sha": "69d4f07a1a10427b270b3077aa4663618d349f86c5e25eaed3f253bee778d699"
+      },
+      {
+        "alpha": "1/1310720",
+        "candidate_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+        "index": 15,
+        "previous_sha": "7ce75beb10ceb66d9ea4a23eec18239585b7f8852158f4c5db9914d640e43fca",
+        "protocol_sha": "a94ca25f6686a848f6fe3d01f3cde8d33412f46bb323c3e09bbd75a2031a05f6",
+        "reference_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+        "sha256": "d2dec50e306f1e46fdac6302e553f47d2c506d810bdd797768c9e0b0144b4cf1",
+        "trial_id": "linear-31-same_code",
+        "workload_sha": "69d4f07a1a10427b270b3077aa4663618d349f86c5e25eaed3f253bee778d699"
+      },
+      {
+        "alpha": "1/2621440",
+        "candidate_sha": "964f00d20cd61c1e478c51517389da1deb6b1ff7b7ce78feac48932165015fcd",
+        "index": 16,
+        "previous_sha": "d2dec50e306f1e46fdac6302e553f47d2c506d810bdd797768c9e0b0144b4cf1",
+        "protocol_sha": "12b778da208ff28bc3e93c42af7d08964549445b2c28b5244032a2ff220eaae0",
+        "reference_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+        "sha256": "8d8285dcc270de22770d1a1a2223dc4815cb4654c5d9d1c4d4a26ec718d4b7b7",
+        "trial_id": "linear-128-native",
+        "workload_sha": "b0d9d45d81c3eb520cd12fd55320f6fe6cd5246eab445b1525d3647ce8666b24"
+      },
+      {
+        "alpha": "1/5242880",
+        "candidate_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+        "index": 17,
+        "previous_sha": "8d8285dcc270de22770d1a1a2223dc4815cb4654c5d9d1c4d4a26ec718d4b7b7",
+        "protocol_sha": "b2ea204fd2c9a06e05cedca26837637cda9c4ce084580fb9eead0d556d3ac0ad",
+        "reference_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+        "sha256": "61a2ea5b1e37d522020d72f4996696f2193ccd4d18f9662f0d132eda1f377a47",
+        "trial_id": "linear-128-same_code",
+        "workload_sha": "b0d9d45d81c3eb520cd12fd55320f6fe6cd5246eab445b1525d3647ce8666b24"
+      }
+    ],
+    "schema_version": 1,
+    "total_alpha": "1/20"
+  },
+  "sources": {
+    "candidate_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956",
+    "reference_sha": "8bb60a61c75145d8cc400cf41ec9d8c8560850a6f55ff23da749698eb8505956"
+  },
+  "status": "no_evidence"
+}

@@ -1,0 +1,1130 @@
+{
+  "artifact": {
+    "allocation_sha": "8f334626ac81091064738bf7d93e41681fffdce7e63b2eb2dbe0b70968c77183",
+    "contract": {
+      "inputs": {
+        "items": [
+          [
+            "dim",
+            {
+              "kind": "int",
+              "value": -1
+            }
+          ],
+          [
+            "x",
+            {
+              "alias_group": 0,
+              "conjugate": false,
+              "device": "cpu",
+              "dtype": "torch.float32",
+              "kind": "tensor",
+              "negative_view": false,
+              "offset": 0,
+              "requires_grad": false,
+              "shape": [
+                4,
+                8,
+                128
+              ],
+              "storage_bytes": 16384,
+              "stride": [
+                1024,
+                128,
+                1
+              ]
+            }
+          ]
+        ],
+        "kind": "dict"
+      },
+      "operator": "softmax",
+      "runtime": {
+        "grad_enabled": true,
+        "interop_threads": 9,
+        "machine": "x86_64",
+        "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+        "python": "3.12.16",
+        "system": "Linux",
+        "threads": 1,
+        "torch": "2.15.0+cpu"
+      },
+      "schema_version": 1,
+      "sha256": "3a78a9b914b8b22426894f295f01dce61a25fa1592a2ce174a792b85739a38cc"
+    },
+    "correctness_sha": "0cb48d25c371107a17f7558d354d13f08e7f6117f6cb6b2b2e3af4ef06614424",
+    "pairs": [
+      {
+        "baseline_ns": 35216,
+        "candidate_ns": 29695,
+        "index": 0,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29334,
+        "candidate_ns": 31348,
+        "index": 1,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29445,
+        "candidate_ns": 30437,
+        "index": 2,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29405,
+        "candidate_ns": 30207,
+        "index": 3,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29866,
+        "candidate_ns": 73577,
+        "index": 4,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 31228,
+        "candidate_ns": 29445,
+        "index": 5,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30257,
+        "candidate_ns": 29695,
+        "index": 6,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30005,
+        "candidate_ns": 29375,
+        "index": 7,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29435,
+        "candidate_ns": 32782,
+        "index": 8,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 30116,
+        "candidate_ns": 29445,
+        "index": 9,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29305,
+        "candidate_ns": 29987,
+        "index": 10,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 30006,
+        "candidate_ns": 29315,
+        "index": 11,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30197,
+        "candidate_ns": 29325,
+        "index": 12,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29966,
+        "candidate_ns": 29345,
+        "index": 13,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29314,
+        "candidate_ns": 29976,
+        "index": 14,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29235,
+        "candidate_ns": 29976,
+        "index": 15,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29956,
+        "candidate_ns": 29275,
+        "index": 16,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30016,
+        "candidate_ns": 29325,
+        "index": 17,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29816,
+        "candidate_ns": 29265,
+        "index": 18,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29415,
+        "candidate_ns": 30006,
+        "index": 19,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 60393,
+        "candidate_ns": 29996,
+        "index": 20,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29354,
+        "candidate_ns": 30487,
+        "index": 21,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29275,
+        "candidate_ns": 30066,
+        "index": 22,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29355,
+        "candidate_ns": 29987,
+        "index": 23,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29746,
+        "candidate_ns": 29936,
+        "index": 24,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29335,
+        "candidate_ns": 30036,
+        "index": 25,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 30066,
+        "candidate_ns": 29335,
+        "index": 26,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29485,
+        "candidate_ns": 29826,
+        "index": 27,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29966,
+        "candidate_ns": 29365,
+        "index": 28,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29404,
+        "candidate_ns": 30005,
+        "index": 29,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29335,
+        "candidate_ns": 30136,
+        "index": 30,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29996,
+        "candidate_ns": 29285,
+        "index": 31,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29786,
+        "candidate_ns": 29405,
+        "index": 32,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 73097,
+        "candidate_ns": 29915,
+        "index": 33,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30747,
+        "candidate_ns": 29395,
+        "index": 34,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30477,
+        "candidate_ns": 29365,
+        "index": 35,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29425,
+        "candidate_ns": 30096,
+        "index": 36,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29415,
+        "candidate_ns": 30026,
+        "index": 37,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29455,
+        "candidate_ns": 29876,
+        "index": 38,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29324,
+        "candidate_ns": 29996,
+        "index": 39,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29405,
+        "candidate_ns": 29846,
+        "index": 40,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29605,
+        "candidate_ns": 30056,
+        "index": 41,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29946,
+        "candidate_ns": 29466,
+        "index": 42,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29395,
+        "candidate_ns": 29996,
+        "index": 43,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29945,
+        "candidate_ns": 40144,
+        "index": 44,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 211135,
+        "candidate_ns": 29244,
+        "index": 45,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30627,
+        "candidate_ns": 28012,
+        "index": 46,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28012,
+        "candidate_ns": 29084,
+        "index": 47,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28824,
+        "candidate_ns": 28152,
+        "index": 48,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 171851,
+        "candidate_ns": 35697,
+        "index": 49,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28202,
+        "candidate_ns": 30627,
+        "index": 50,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 39975,
+        "candidate_ns": 28323,
+        "index": 51,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 168835,
+        "candidate_ns": 33943,
+        "index": 52,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29996,
+        "candidate_ns": 167313,
+        "index": 53,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 35216,
+        "candidate_ns": 28343,
+        "index": 54,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 30407,
+        "candidate_ns": 201807,
+        "index": 55,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 31479,
+        "candidate_ns": 28102,
+        "index": 56,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 50585,
+        "candidate_ns": 28393,
+        "index": 57,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 29054,
+        "candidate_ns": 28203,
+        "index": 58,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 164317,
+        "candidate_ns": 33954,
+        "index": 59,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 172502,
+        "candidate_ns": 30106,
+        "index": 60,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 29575,
+        "candidate_ns": 233857,
+        "index": 61,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 171560,
+        "candidate_ns": 31388,
+        "index": 62,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28133,
+        "candidate_ns": 30086,
+        "index": 63,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28944,
+        "candidate_ns": 27982,
+        "index": 64,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28734,
+        "candidate_ns": 28103,
+        "index": 65,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28013,
+        "candidate_ns": 28303,
+        "index": 66,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 27982,
+        "candidate_ns": 28543,
+        "index": 67,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 27893,
+        "candidate_ns": 28553,
+        "index": 68,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28353,
+        "candidate_ns": 67987,
+        "index": 69,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 32621,
+        "candidate_ns": 27962,
+        "index": 70,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28023,
+        "candidate_ns": 28803,
+        "index": 71,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28043,
+        "candidate_ns": 28603,
+        "index": 72,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28002,
+        "candidate_ns": 28754,
+        "index": 73,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28523,
+        "candidate_ns": 27932,
+        "index": 74,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 27942,
+        "candidate_ns": 28574,
+        "index": 75,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28483,
+        "candidate_ns": 27932,
+        "index": 76,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 27932,
+        "candidate_ns": 28693,
+        "index": 77,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28494,
+        "candidate_ns": 27811,
+        "index": 78,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 27922,
+        "candidate_ns": 28404,
+        "index": 79,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 27932,
+        "candidate_ns": 28664,
+        "index": 80,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 27812,
+        "candidate_ns": 28613,
+        "index": 81,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 33513,
+        "candidate_ns": 75992,
+        "index": 82,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28122,
+        "candidate_ns": 28974,
+        "index": 83,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 27922,
+        "candidate_ns": 28694,
+        "index": 84,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 27882,
+        "candidate_ns": 28674,
+        "index": 85,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28494,
+        "candidate_ns": 27892,
+        "index": 86,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28033,
+        "candidate_ns": 28584,
+        "index": 87,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28554,
+        "candidate_ns": 27962,
+        "index": 88,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28654,
+        "candidate_ns": 28002,
+        "index": 89,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28664,
+        "candidate_ns": 28182,
+        "index": 90,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28062,
+        "candidate_ns": 28433,
+        "index": 91,
+        "order": "BA"
+      },
+      {
+        "baseline_ns": 28443,
+        "candidate_ns": 28172,
+        "index": 92,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28553,
+        "candidate_ns": 28093,
+        "index": 93,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28583,
+        "candidate_ns": 27861,
+        "index": 94,
+        "order": "AB"
+      },
+      {
+        "baseline_ns": 28623,
+        "candidate_ns": 69820,
+        "index": 95,
+        "order": "BA"
+      }
+    ],
+    "protocol": {
+      "gate": {
+        "alpha": "1/327680",
+        "bets": [
+          "1/10",
+          "1/4",
+          "1/2"
+        ],
+        "max_pairs": 96,
+        "min_pairs": 12,
+        "minimum_speedup": "21/20"
+      },
+      "input_sha256": "477a52c563bc4c845179167b6cdc61536d84710645b05d5f4300c1279e91265b",
+      "order_seed": 13,
+      "repeats": 5,
+      "schema_version": 1,
+      "warmup": 3
+    },
+    "schema_version": 1,
+    "summary": {
+      "decision": "no_evidence",
+      "log_e": -8.00248708530068,
+      "pairs": 96,
+      "promoted_at": null,
+      "wins": 16
+    }
+  },
+  "audit": {
+    "alpha": "1/327680",
+    "decision": "no_evidence",
+    "log_e": -8.002487085300686,
+    "pairs": 96,
+    "promoted_at": null,
+    "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+    "valid": true,
+    "wins": 16
+  },
+  "correctness": {
+    "atol": 1e-05,
+    "cases": [
+      {
+        "case": "tail31",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    31
+                  ],
+                  "storage_bytes": 3968,
+                  "stride": [
+                    248,
+                    31,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "08cc11270516733f99aa3806f3da2ac93b49d20f8bbb89351c610277fd8b0b51"
+        },
+        "gradient_checked": false,
+        "input_sha256": "616d5e2e4e1f4a3e9bc717f19927cdc6002cd87c6ea6069c01c674df4ad6d244",
+        "passed": true
+      },
+      {
+        "case": "strided65",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    65
+                  ],
+                  "storage_bytes": 16640,
+                  "stride": [
+                    1040,
+                    130,
+                    2
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "da5b0a4a3b9aa43aa88610e10f4c04f85036309ae7eb9d46b1efe1f3a533eda1"
+        },
+        "gradient_checked": false,
+        "input_sha256": "18a47563d53777b9bec35703e367d2d98f797af60cab93ebb61233cae88b15bf",
+        "passed": true
+      },
+      {
+        "case": "float64_gradient17",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float64",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": true,
+                  "shape": [
+                    4,
+                    8,
+                    17
+                  ],
+                  "storage_bytes": 4352,
+                  "stride": [
+                    136,
+                    17,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "a061868f9549496f7128ec7a07750b744132a47b8557a4634c8c8d9c5d53226e"
+        },
+        "gradient_checked": true,
+        "input_sha256": "2d7f3c49c364a83a12fb0f04c160fd89bc33d2020371cc14e3c8d9e67ed324d1",
+        "passed": true
+      },
+      {
+        "case": "zeros33",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    33
+                  ],
+                  "storage_bytes": 4224,
+                  "stride": [
+                    264,
+                    33,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "5ef994aaf2a48b68a3aa2edc87ff758b4133916fede345fce9483b941bb2c6da"
+        },
+        "gradient_checked": false,
+        "input_sha256": "46ea0044922b2b2abd12b26ff903d09affec938220fe481258f6e1e44abd9171",
+        "passed": true
+      },
+      {
+        "case": "__timed__",
+        "contract": {
+          "inputs": {
+            "items": [
+              [
+                "dim",
+                {
+                  "kind": "int",
+                  "value": -1
+                }
+              ],
+              [
+                "x",
+                {
+                  "alias_group": 0,
+                  "conjugate": false,
+                  "device": "cpu",
+                  "dtype": "torch.float32",
+                  "kind": "tensor",
+                  "negative_view": false,
+                  "offset": 0,
+                  "requires_grad": false,
+                  "shape": [
+                    4,
+                    8,
+                    128
+                  ],
+                  "storage_bytes": 16384,
+                  "stride": [
+                    1024,
+                    128,
+                    1
+                  ]
+                }
+              ]
+            ],
+            "kind": "dict"
+          },
+          "operator": "softmax",
+          "runtime": {
+            "grad_enabled": true,
+            "interop_threads": 9,
+            "machine": "x86_64",
+            "process_nonce": "ae0ed68782884536bc2a306db84b5606",
+            "python": "3.12.16",
+            "system": "Linux",
+            "threads": 1,
+            "torch": "2.15.0+cpu"
+          },
+          "schema_version": 1,
+          "sha256": "3a78a9b914b8b22426894f295f01dce61a25fa1592a2ce174a792b85739a38cc"
+        },
+        "gradient_checked": false,
+        "input_sha256": "477a52c563bc4c845179167b6cdc61536d84710645b05d5f4300c1279e91265b",
+        "passed": true
+      }
+    ],
+    "rtol": 0.0001,
+    "schema_version": 1,
+    "scope": "declared examples and input-mutation contract; not a proof for all tensor values",
+    "valid": true
+  },
+  "ledger": {
+    "allocations": [
+      {
+        "alpha": "1/40",
+        "candidate_sha": "74f9a1d7565737cf5edbdc7f709a669b8bb6563abaa6201b44d6f684701973b8",
+        "index": 0,
+        "previous_sha": "0000000000000000000000000000000000000000000000000000000000000000",
+        "protocol_sha": "83438a1536a1fb4606c57741d4c91e17632c857d65631121c26125cc1ae0251d",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "a23dce789cbf157004eca2fd95911e563a5b5bdff1b4ae95e74fc2c93cf98f8f",
+        "trial_id": "rms_norm-31-native",
+        "workload_sha": "ed8db452734e6d36f0aded925117b3e029e11d86d3e198e582e5505e72a1331f"
+      },
+      {
+        "alpha": "1/80",
+        "candidate_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "index": 1,
+        "previous_sha": "a23dce789cbf157004eca2fd95911e563a5b5bdff1b4ae95e74fc2c93cf98f8f",
+        "protocol_sha": "dad0d42e08cbf32d5776a91755ec5c48b2bfc2e17be553db6e9f0ff9188073ca",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "fc9a20037df056c72a68e3a5a65df0f745b4a0787b30e8a9cace04116365c640",
+        "trial_id": "rms_norm-31-same_code",
+        "workload_sha": "ed8db452734e6d36f0aded925117b3e029e11d86d3e198e582e5505e72a1331f"
+      },
+      {
+        "alpha": "1/160",
+        "candidate_sha": "cc9ba66f25aacdf035c59440f9cc90a06f42e5d53534f4101593ed8ef0ebef2f",
+        "index": 2,
+        "previous_sha": "fc9a20037df056c72a68e3a5a65df0f745b4a0787b30e8a9cace04116365c640",
+        "protocol_sha": "ad53efa322cf4867ad35f50bb15b4b7bf992d43663a4f43aa55fc13499d7b9b4",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "efc25c8c482f7be79280a65a498fa4be8a74e20266d6d2f8291184e3cee0278e",
+        "trial_id": "rms_norm-31-slowdown",
+        "workload_sha": "ed8db452734e6d36f0aded925117b3e029e11d86d3e198e582e5505e72a1331f"
+      },
+      {
+        "alpha": "1/320",
+        "candidate_sha": "74f9a1d7565737cf5edbdc7f709a669b8bb6563abaa6201b44d6f684701973b8",
+        "index": 3,
+        "previous_sha": "efc25c8c482f7be79280a65a498fa4be8a74e20266d6d2f8291184e3cee0278e",
+        "protocol_sha": "07fc634f62ac2fe4434f8d1b437aef04f31f46559f783c624b68590943d3c6eb",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "7cd86b0996533c6da48712c67c538715e0a37baac76d41dbffbbccdb5bfbd180",
+        "trial_id": "rms_norm-128-native",
+        "workload_sha": "14369a96b7f4bb9ed5ce3b722419b8fb94f4bb6ee7a46719185296946622342c"
+      },
+      {
+        "alpha": "1/640",
+        "candidate_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "index": 4,
+        "previous_sha": "7cd86b0996533c6da48712c67c538715e0a37baac76d41dbffbbccdb5bfbd180",
+        "protocol_sha": "a4082588ebf2be072da3d0b867cedcdf17c11965083cc6bcc1e59d93ae179194",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "35c4cdbbcaeca1ac1427a77983621df11cd3eae6b8b41c3dd78df0902d35a5ce",
+        "trial_id": "rms_norm-128-same_code",
+        "workload_sha": "14369a96b7f4bb9ed5ce3b722419b8fb94f4bb6ee7a46719185296946622342c"
+      },
+      {
+        "alpha": "1/1280",
+        "candidate_sha": "cc9ba66f25aacdf035c59440f9cc90a06f42e5d53534f4101593ed8ef0ebef2f",
+        "index": 5,
+        "previous_sha": "35c4cdbbcaeca1ac1427a77983621df11cd3eae6b8b41c3dd78df0902d35a5ce",
+        "protocol_sha": "c5aa276b2abd6fa81537db0f9adaf3d64bb8f0cab9ebbb5941fff69b03da2e7f",
+        "reference_sha": "0512ae00f713aa8742e7c7e8f7f287e0b141e6cb4fb264e3b8523db3e5ae9259",
+        "sha256": "7d021fdde31c764805505abe30841ddf16d73f7c8bb8088245f4a4270376844e",
+        "trial_id": "rms_norm-128-slowdown",
+        "workload_sha": "14369a96b7f4bb9ed5ce3b722419b8fb94f4bb6ee7a46719185296946622342c"
+      },
+      {
+        "alpha": "1/2560",
+        "candidate_sha": "08dc2ed27094dc2c8fe1d73de75ce215d1c13f6bbc0cae495739d6adc609fa54",
+        "index": 6,
+        "previous_sha": "7d021fdde31c764805505abe30841ddf16d73f7c8bb8088245f4a4270376844e",
+        "protocol_sha": "16dae07455cef0e60cb17c26bdd61a71cc6fc2540a26cbfe69cf98452d8523f3",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "e96706ca5db215ea171a1c5071652ac1e89796cbb1f4c3fd94d2bc3aabf4a572",
+        "trial_id": "layer_norm-31-native",
+        "workload_sha": "491008f140a2974b20d5e240ae5cb216879bd80d4f0900a8c668843838441764"
+      },
+      {
+        "alpha": "1/5120",
+        "candidate_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "index": 7,
+        "previous_sha": "e96706ca5db215ea171a1c5071652ac1e89796cbb1f4c3fd94d2bc3aabf4a572",
+        "protocol_sha": "751dea6bbf308f8c705a4b9da722cbaa1daaedc683793616f22cd570e07f4aa4",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "fd312f2d462a99e94ba37cb1f4fd03a69e4a9de2ad4941482fad524ca4944c64",
+        "trial_id": "layer_norm-31-same_code",
+        "workload_sha": "491008f140a2974b20d5e240ae5cb216879bd80d4f0900a8c668843838441764"
+      },
+      {
+        "alpha": "1/10240",
+        "candidate_sha": "08dc2ed27094dc2c8fe1d73de75ce215d1c13f6bbc0cae495739d6adc609fa54",
+        "index": 8,
+        "previous_sha": "fd312f2d462a99e94ba37cb1f4fd03a69e4a9de2ad4941482fad524ca4944c64",
+        "protocol_sha": "c75340eab0e2c6dc2c5d793db9be32bace25f8f493ebfd56b8cdadc4ef6dbd36",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "8a16829cd70febc5c5a8916b4b5575baf41e160a8cce30d0a877de7bd35e27ff",
+        "trial_id": "layer_norm-128-native",
+        "workload_sha": "cda1cf5b9f7f540208786406576c3736f2536b46f90f418db15eb3289748e07c"
+      },
+      {
+        "alpha": "1/20480",
+        "candidate_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "index": 9,
+        "previous_sha": "8a16829cd70febc5c5a8916b4b5575baf41e160a8cce30d0a877de7bd35e27ff",
+        "protocol_sha": "e0827bcf8ba226d8544b619d95efd22d2499ca89f3958955173a3520e4e1b81e",
+        "reference_sha": "a134154bfae857a7ba4d79d2287f6b8d14b498579b48627509808f3688173de4",
+        "sha256": "d3d8230bf589f29b98d2e57af6761d9f2f04e295a17f2293089d511cc44172b4",
+        "trial_id": "layer_norm-128-same_code",
+        "workload_sha": "cda1cf5b9f7f540208786406576c3736f2536b46f90f418db15eb3289748e07c"
+      },
+      {
+        "alpha": "1/40960",
+        "candidate_sha": "af760eb18c634c0b52de90ecca19213f123859c6c5b81a9d7c810066a1943173",
+        "index": 10,
+        "previous_sha": "d3d8230bf589f29b98d2e57af6761d9f2f04e295a17f2293089d511cc44172b4",
+        "protocol_sha": "0e07271731e84adfe208ec8c182d4742c91d81debd2f13350654b21478245318",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "42099b04cadcc6dadf046f5ce9c7d036a215099e8ef8d48075e2525c98a9ffb5",
+        "trial_id": "softmax-31-native",
+        "workload_sha": "08cc11270516733f99aa3806f3da2ac93b49d20f8bbb89351c610277fd8b0b51"
+      },
+      {
+        "alpha": "1/81920",
+        "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "index": 11,
+        "previous_sha": "42099b04cadcc6dadf046f5ce9c7d036a215099e8ef8d48075e2525c98a9ffb5",
+        "protocol_sha": "e50e884babcc8c5829e017103a3a23fd419e2adf3f08d53168aafd402060eb3a",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "b284358d6053a5327d5159b13100ff50fdffb7c194c98e103ed84d3d5422da03",
+        "trial_id": "softmax-31-same_code",
+        "workload_sha": "08cc11270516733f99aa3806f3da2ac93b49d20f8bbb89351c610277fd8b0b51"
+      },
+      {
+        "alpha": "1/163840",
+        "candidate_sha": "af760eb18c634c0b52de90ecca19213f123859c6c5b81a9d7c810066a1943173",
+        "index": 12,
+        "previous_sha": "b284358d6053a5327d5159b13100ff50fdffb7c194c98e103ed84d3d5422da03",
+        "protocol_sha": "427bb62592e2782dd33059168288f2ccfc48273091f935dc3eb2b6e71b7cd2dc",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "84c6bbad3de5b5062a926115677e42232db48e61a47f73d083cd4df5ca74d294",
+        "trial_id": "softmax-128-native",
+        "workload_sha": "3a78a9b914b8b22426894f295f01dce61a25fa1592a2ce174a792b85739a38cc"
+      },
+      {
+        "alpha": "1/327680",
+        "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "index": 13,
+        "previous_sha": "84c6bbad3de5b5062a926115677e42232db48e61a47f73d083cd4df5ca74d294",
+        "protocol_sha": "f3141bd6681aff756affa528569c9a1deb7f5957dedf87b4c72771cdb4d58baa",
+        "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+        "sha256": "8f334626ac81091064738bf7d93e41681fffdce7e63b2eb2dbe0b70968c77183",
+        "trial_id": "softmax-128-same_code",
+        "workload_sha": "3a78a9b914b8b22426894f295f01dce61a25fa1592a2ce174a792b85739a38cc"
+      }
+    ],
+    "schema_version": 1,
+    "total_alpha": "1/20"
+  },
+  "sources": {
+    "candidate_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b",
+    "reference_sha": "ace1e9a33eab37f44efa2525811d2ede7500545aead98aff8ca0dbb0b045e01b"
+  },
+  "status": "no_evidence"
+}

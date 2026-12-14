@@ -1,0 +1,470 @@
+{
+  "collection_context": "shared development host; repeated after operator-validation tests completed; no CPU affinity or isolation",
+  "counts": {
+    "promotions": 2,
+    "same_code_promotions": 0,
+    "slowdown_promotions": 0,
+    "trials": 18
+  },
+  "device": "cpu",
+  "rejected_control": "correctness_rejected",
+  "schema_version": 1,
+  "scope": "small synthetic CPU shapes and classical native PyTorch candidates; all outcomes retained; no GPU claim",
+  "stopping_controls": [
+    {
+      "alpha": "1/20",
+      "crossing_probability": "2795836719242207/144115188075855872",
+      "horizon": 64,
+      "method": "mixture",
+      "min_pairs": 12,
+      "probability": 0.019400014367469735,
+      "scope": "exact independent fair-coin prefix calculation, not measured hardware error rates"
+    },
+    {
+      "alpha": "1/20",
+      "crossing_probability": "699373427907393607/4611686018427387904",
+      "horizon": 64,
+      "method": "peek_fixed_sign",
+      "min_pairs": 12,
+      "probability": 0.1516524379831661,
+      "scope": "exact independent fair-coin prefix calculation, not measured hardware error rates"
+    }
+  ],
+  "threads": 1,
+  "torch": "2.15.0+cpu",
+  "traffic": {
+    "covered_traffic_fraction": "1",
+    "rows": [
+      {
+        "baseline_mean_ns": 20053.170833333334,
+        "candidate_mean_ns": 18697.860416666666,
+        "mean_speedup": 1.0724847863052067,
+        "selected_mean_ns": 20053.170833333334,
+        "status": "no_evidence",
+        "weight": "1",
+        "workload": "rms_norm-31",
+        "workload_sha": "21efb8c3dfc407b9112a8d60b89b6d1d033f5da5313339b589f3da1e6f5756fd"
+      },
+      {
+        "baseline_mean_ns": 22296.9375,
+        "candidate_mean_ns": 21419.66875,
+        "mean_speedup": 1.0409562239378702,
+        "selected_mean_ns": 22296.9375,
+        "status": "no_evidence",
+        "weight": "1",
+        "workload": "rms_norm-128",
+        "workload_sha": "6f7a8379f60d8c4362bff14dc2cd84661f00115d416184690457c129feedf022"
+      },
+      {
+        "baseline_mean_ns": 6564.01875,
+        "candidate_mean_ns": 7721.116666666667,
+        "mean_speedup": 0.8501385270265311,
+        "selected_mean_ns": 6564.01875,
+        "status": "no_evidence",
+        "weight": "1",
+        "workload": "layer_norm-31",
+        "workload_sha": "1a3738c1b913679ae60bfcf0b33df3cfe8e654a52a80893b39c39eba7a064746"
+      },
+      {
+        "baseline_mean_ns": 7299.983333333334,
+        "candidate_mean_ns": 7945.527083333333,
+        "mean_speedup": 0.918753816678304,
+        "selected_mean_ns": 7299.983333333334,
+        "status": "no_evidence",
+        "weight": "1",
+        "workload": "layer_norm-128",
+        "workload_sha": "d5c966b41171d68a2b79d36ccb8f617ba205630f6f4ba2d536be6bb1a1687b06"
+      },
+      {
+        "baseline_mean_ns": 4012.5270833333334,
+        "candidate_mean_ns": 4155.947916666667,
+        "mean_speedup": 0.9654902236002115,
+        "selected_mean_ns": 4012.5270833333334,
+        "status": "no_evidence",
+        "weight": "1",
+        "workload": "softmax-31",
+        "workload_sha": "811146187e4d38e18f6f92e08362bead1483d2d3ca58776ae5ec48ad3cb1c483"
+      },
+      {
+        "baseline_mean_ns": 6772.566666666667,
+        "candidate_mean_ns": 6736.697916666667,
+        "mean_speedup": 1.0053243815358353,
+        "selected_mean_ns": 6772.566666666667,
+        "status": "no_evidence",
+        "weight": "1",
+        "workload": "softmax-128",
+        "workload_sha": "8c816e25ba3c9a8c5d152ae228d6ffba3d8fdde4bdb85824996c6fdda5532376"
+      },
+      {
+        "baseline_mean_ns": 10484.564,
+        "candidate_mean_ns": 7594.008,
+        "mean_speedup": 1.3806364175544719,
+        "selected_mean_ns": 7594.008,
+        "status": "promote",
+        "weight": "1",
+        "workload": "linear-31",
+        "workload_sha": "66fbbb1da425260d94f20f405fe3919e7a2ceaf1aba0f082b56b3d7ab0de0c81"
+      },
+      {
+        "baseline_mean_ns": 19460.4375,
+        "candidate_mean_ns": 14831.2,
+        "mean_speedup": 1.3121283173310319,
+        "selected_mean_ns": 14831.2,
+        "status": "promote",
+        "weight": "1",
+        "workload": "linear-128",
+        "workload_sha": "d4efd6f693f6241f75546344d9fccd5c5215a31f3156558cd75360a80660dfe5"
+      }
+    ],
+    "schema_version": 1,
+    "scope": "descriptive arithmetic means under declared traffic; optional-stopping gate tests conditional win probability, not expected latency; dispatch overhead excluded",
+    "selected_traffic_speedup": 1.0840910587814077,
+    "status": "complete",
+    "traffic_speedup": 1.0880134740219776,
+    "worst_observed_mean_speedup": 0.8501385270265311
+  },
+  "trials": [
+    {
+      "audit": {
+        "alpha": "1/40",
+        "decision": "no_evidence",
+        "log_e": -3.382588849585261,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 39
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "rms_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "rms_norm-31-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/80",
+        "decision": "no_evidence",
+        "log_e": -1.2852884012319805,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 49
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "rms_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "rms_norm-31-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/160",
+        "decision": "no_evidence",
+        "log_e": -11.213221766781373,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 0
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "rms_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "rms_norm-31-slowdown",
+      "variant": "slowdown"
+    },
+    {
+      "audit": {
+        "alpha": "1/320",
+        "decision": "no_evidence",
+        "log_e": -2.3627804042423577,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 44
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "rms_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "rms_norm-128-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/640",
+        "decision": "no_evidence",
+        "log_e": 0.6537826871656307,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 56
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "rms_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "rms_norm-128-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/1280",
+        "decision": "no_evidence",
+        "log_e": -11.213221766781373,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 0
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "rms_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "rms_norm-128-slowdown",
+      "variant": "slowdown"
+    },
+    {
+      "audit": {
+        "alpha": "1/2560",
+        "decision": "no_evidence",
+        "log_e": -9.808526704056135,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 7
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "layer_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "layer_norm-31-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/5120",
+        "decision": "no_evidence",
+        "log_e": -7.400469502522867,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 19
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "layer_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "layer_norm-31-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/10240",
+        "decision": "no_evidence",
+        "log_e": -9.206514280543047,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 10
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "layer_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "layer_norm-128-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/20480",
+        "decision": "no_evidence",
+        "log_e": -6.798443479141156,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 22
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "layer_norm",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "layer_norm-128-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/40960",
+        "decision": "no_evidence",
+        "log_e": -10.209868196451282,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 5
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "softmax",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "softmax-31-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/81920",
+        "decision": "no_evidence",
+        "log_e": -8.403830130574192,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 14
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "softmax",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "softmax-31-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/163840",
+        "decision": "no_evidence",
+        "log_e": -9.407185124446471,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 9
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "softmax",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "softmax-128-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/327680",
+        "decision": "no_evidence",
+        "log_e": -8.604501339309365,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 13
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "softmax",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "softmax-128-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/655360",
+        "decision": "promote",
+        "log_e": 13.683672238153349,
+        "pairs": 50,
+        "promoted_at": 50,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 45
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "linear",
+      "pairs": 50,
+      "status": "promote",
+      "trial": "linear-31-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/1310720",
+        "decision": "no_evidence",
+        "log_e": -0.5528480194405461,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 52
+      },
+      "correctness": true,
+      "hidden": 31,
+      "operator": "linear",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "linear-31-same_code",
+      "variant": "same_code"
+    },
+    {
+      "audit": {
+        "alpha": "1/2621440",
+        "decision": "promote",
+        "log_e": 15.068803488496883,
+        "pairs": 48,
+        "promoted_at": 48,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 45
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "linear",
+      "pairs": 48,
+      "status": "promote",
+      "trial": "linear-128-native",
+      "variant": "native"
+    },
+    {
+      "audit": {
+        "alpha": "1/5242880",
+        "decision": "no_evidence",
+        "log_e": -1.9437923214438797,
+        "pairs": 96,
+        "promoted_at": null,
+        "scope": "recomputed declared evidence; source execution, timing truth and a complete experiment history require trusted collection",
+        "valid": true,
+        "wins": 46
+      },
+      "correctness": true,
+      "hidden": 128,
+      "operator": "linear",
+      "pairs": 96,
+      "status": "no_evidence",
+      "trial": "linear-128-same_code",
+      "variant": "same_code"
+    }
+  ]
+}
